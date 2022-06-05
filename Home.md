@@ -28,7 +28,7 @@ TODO
 
 ## System DFF
 
-TODO
+The **system D Flip-flop** (Sys-DFF) captures the input data on **every clock cycle**. Therefore, this is is a component that is all the time reading information, at the system clock frecuency (very fast)
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-01.png)
 
