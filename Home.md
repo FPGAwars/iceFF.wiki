@@ -10,8 +10,15 @@
 
 In this collection you will find **Flip Flops**. Use these blocks in your digital circuits for opensource FPGAs created with [icestudio](https://icestudio.io/)
 
-TODO
+TODO: Image with different flavours of Flip-flops
 
+# Installation in Icestudio  
+
+Find **information about collections** and **how to install** them on this link: [Installing the iceK collection in Icestudio](https://github.com/FPGAwars/iceK/wiki#installation-in-icestudio). It was written for the iceK collection as an example. Use the repo of the icegates collection instead
+
+### Quick Download:
+* Download the **ZIP file** from the latest release (TODO)  
+* ...or get the ZIP file with the **latest changes** from the main branch: [iceFF.zip](https://github.com/FPGAwars/iceCoders/archive/refs/heads/main.zip)
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
