@@ -8,7 +8,7 @@
 * [D Flip-Flops](#d-flip-flops)  
   * [System DFF](#system-dff)  
     * [Implementation](#implementation)  
-    * [Example 1: Generating an initial 1 cycle pulse](#example-1-generating-a-1-cycle-pulse)
+    * [Example 1: Generating an initial 1 cycle pulse](#example-1-generating-an-initial-1-cycle-pulse)  
 
 # Introduction
 
