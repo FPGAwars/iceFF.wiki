@@ -46,9 +46,21 @@ Because the System DFF captures data at cycle n and output it at cycle n+1, it s
 
 ### Implementation
 
+As the System D Flip-flop is a **foundamental component**, it is implemented directly in Verilog
+
 TODO
 
+(Picture)
 
+(Verilog code)
+
+### Example 1: Generating a 1-cycle pulse
+
+TODO
+
+### Example 2: Delaying a signal 2 cycles
+
+TODO
 
 
 -------
