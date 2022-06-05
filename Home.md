@@ -32,6 +32,23 @@ The **system D Flip-flop** (Sys-DFF) captures the input data on **every clock cy
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-01.png)
 
+The input data at a given **cycle n** is capture on the rising edge of the system clock and output at the **cycle n+1**. Its initial value, (the value at cycle 0) can be set as a parameter. Its default value is 0
+
+This is the Trut table
+
+| input (cycle n) | output (cycle n+1) | 
+|-----------------|--------------------|
+|  0              |    0               |
+|  1              |    1               |
+
+Because the System DFF captures data at cycle n and output it at cycle n+1, it said that **it "Delays" the data 1 cycle**. That is the reason why it is call D Flip-Flip. The D means "Delay"
+
+### Implementation
+
+TODO
+
+
+
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
