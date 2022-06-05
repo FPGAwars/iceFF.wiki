@@ -12,7 +12,6 @@ In this collection you will find **Flip Flops**. Use these blocks in your digita
 
 TODO
 
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/intro-01.png)
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
