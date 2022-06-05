@@ -48,11 +48,20 @@ Because the System DFF captures data at cycle n and output it at cycle n+1, it s
 
 As the System D Flip-flop is a **foundamental component**, it is implemented directly in Verilog
 
-TODO
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-02.png)
 
-(Picture)
+This is the verilog code:
 
-(Verilog code)
+```verilog
+//-- Initial value
+reg q = INI;
+
+//-- Capture the input data  
+//-- on the rising edge of  
+//-- the system clock
+always @(posedge clk)
+  q <= d;
+```
 
 ### Example 1: Generating a 1-cycle pulse
 
