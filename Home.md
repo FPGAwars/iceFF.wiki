@@ -12,7 +12,7 @@
     * [Example 2: Delaying a signal 2 cycles](https://github.com/FPGAwars/iceFF/wiki#example-2-delaying-a-signal-2-cycles)  
   * [System DFF with reset](#system-dff-with-reset)  
     * [Implementation](#implementation-1)  
-    * [Example 3: A pulse two cycles wide](#example-3-a-pulse-two-cycles-wide)  
+    * [Example 3: A pulse two cycles wide](#example-3-generating-a-two-cycles-pulse)  
 
 # Introduction
 
