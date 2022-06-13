@@ -88,8 +88,22 @@ The output signal from the DFF is measurred with the [LEDOscope](https://github.
 
 ### Example 2: Delaying a signal 2 cycles
 
-TODO
+In this example, the previous initial pulse is **delayed two cycles**. Any signal can be delay 1 cycle using a DFF. If we want to delay it two cycles, we should connect two DFF in cascade
 
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-04.png)
+
+In this table the values for the different signals in the circuit are shown:
+
+| Signal        |  cycle 0  | cycle 1  | cycle 2 | cycle 3 |
+|---------------|-----------|----------|---------|---------|
+| Initial pulse | 1         |   0      |    0    |   0     |
+| DFF1 output   | 0         |   1      |    0    |   0     |
+| DFF2 output   | 0         |   0      |    1    |   0     |
+
+The output of the DFF2, the one we are meassuring, is the same than the initial pulse, but delayed 2 cycles: It is 0 during cycles 0 and 1 and the pulse appears in cycle 2
+
+
+TODO
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
