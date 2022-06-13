@@ -74,7 +74,7 @@ In this example an initial pulse is generated using a system DFF. The pulse widt
 
 The cycle 0 is the first cycle produced in the FPGA (After the FPGA is configured, the cycle 0 starts). The DFF contains initially 1 (its initial value, set by the top **Init** parameter)
 
-In the next cycles, a value 0 is capture on the DFF
+In the next cycles, a value 0 is captured on the DFF
 
 TODO
 
