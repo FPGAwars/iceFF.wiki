@@ -66,7 +66,7 @@ always @(posedge clk)
 
 ### Example 1: Generating an initial 1-cycle pulse
 
-In this example an initial pulse is generated using a system DFF. The pulse width is 1 cycle. These are the values of the signal over time:
+In this example an **initial pulse** is generated using a system DFF. The pulse width is 1 cycle. These are the values of the signal over time:
 
 | Cycle 0 | cycle 1 | Cycle 2 | Cycle 3 |
 |---------|---------|---------|---------|
@@ -76,7 +76,14 @@ The cycle 0 is the first cycle produced in the FPGA (After the FPGA is configure
 
 In the next cycles, a value 0 is captured on the DFF
 
-TODO
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-03.png)
+
+The output signal from the DFF is measurred with the [LEDOscope](https://github.com/FPGAwars/iceLedoscope). It allow us to see the first 4 cycles of a signal. The value for every cycle is display on a LED. After loading this circuit on the Alhambra-II board the state of the LEDs will be:
+
+|  LED0 (cycle 0) | LED 1 (cycle 1) | LED 2 (cycle 2) | LED 3 (cycle 3) |
+|-----------------|-----------------|-----------------|-----------------|
+| ON (1)          | OFF (0)         | OFF (0)         | OFF (0)         |
+
 
 ### Example 2: Delaying a signal 2 cycles
 
