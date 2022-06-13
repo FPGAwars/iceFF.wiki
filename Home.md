@@ -111,9 +111,9 @@ When tested on the Alhambra-II board, we will see that pattern on the LEDs:
 
 ## System DFF with reset
 
-TODO
+The **System D Flip-flop with reset** (Sys-DFF-rst) works exactly the same as the Sys-DFF: it captures the input data on **every clock cycle**. But it includes the `rst` input (with priority over d) for setting the DFF to its initial value (The one set in their Init top parameter)
 
-The **system D Flip-flop** (Sys-DFF) captures the input data on **every clock cycle**. Therefore, this is is a component that is all the time reading information, at the system clock frecuency (very fast)
+TODO
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-01.png)
 
