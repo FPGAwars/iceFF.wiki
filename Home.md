@@ -133,6 +133,8 @@ Notice that the priority is on the `rst` pin, as it is used for selecting the mu
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-06.png)
 
+The **Sys-DFF-rst-verilog** is exactly the same than the Sys-DFF-rst but implemented directly in **verilog**:
+
 TODO
 
 
