@@ -102,7 +102,7 @@ In this table the values for the different signals in the circuit are shown:
 
 The output of the DFF2, the one we are meassuring, is the same than the initial pulse, but delayed 2 cycles: It is 0 during cycles 0 and 1 and the pulse appears in cycle 2
 
-When tested on the Alhambra-II board, we will see that patter on the LEDs:
+When tested on the Alhambra-II board, we will see that pattern on the LEDs:
 
 |  LED0 (cycle 0) | LED 1 (cycle 1) | LED 2 (cycle 2) | LED 3 (cycle 3) |
 |-----------------|-----------------|-----------------|-----------------|
