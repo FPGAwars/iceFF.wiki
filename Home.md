@@ -159,7 +159,7 @@ begin
  
 end
 ```
-### Example 3: Two cycles pulse with
+### Example 3: A pulse two cycles wide
 
 TODO
 
