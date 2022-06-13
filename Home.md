@@ -108,6 +108,7 @@ When tested on the Alhambra-II board, we will see that pattern on the LEDs:
 |-----------------|-----------------|-----------------|-----------------|
 | OFF (0)         | OFF (0)         | ON (1)          | OFF (0)         |
 
+## System DFF with reset
 
 TODO
 
