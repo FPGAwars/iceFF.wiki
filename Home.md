@@ -124,6 +124,27 @@ This is the table that defines how this Flip-Flop works. The rst input has prior
 |  1  |  x          | Initial value      |
 
 
+### Implementation
+
+TODO
+
+As the System D Flip-flop is a **foundamental component**, it is implemented directly in Verilog
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-02.png)
+
+This is the verilog code:
+
+```verilog
+//-- Initial value
+reg q = INI;
+
+//-- Capture the input data  
+//-- on the rising edge of  
+//-- the system clock
+always @(posedge clk)
+  q <= d;
+```
+
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
 
