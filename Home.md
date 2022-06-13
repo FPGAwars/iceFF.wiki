@@ -135,8 +135,7 @@ Notice that the priority is on the `rst` pin, as it is used for selecting the mu
 
 The **Sys-DFF-rst-verilog** is exactly the same than the Sys-DFF-rst but implemented directly in **verilog**:
 
-TODO
-
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-07.png)
 
 This is the verilog code:
 
@@ -144,11 +143,20 @@ This is the verilog code:
 //-- Initial value
 reg q = INI;
 
-//-- Capture the input data  
-//-- on the rising edge of  
-//-- the system clock
 always @(posedge clk)
-  q <= d;
+begin
+ 
+ //-- The priority is for
+ //-- the reset input
+ if (rst == 1'b1)
+   q <= INI;
+   
+ //-- If reset is not active,
+ //-- then capture the input data
+ else
+   q <= d;
+ 
+end
 ```
 
 -------
