@@ -66,6 +66,16 @@ always @(posedge clk)
 
 ### Example 1: Generating an initial 1-cycle pulse
 
+In this example an initial pulse is generated using a system DFF. The pulse width is 1 cycle. These are the values of the signal over time:
+
+| Cycle 0 | cycle 1 | Cycle 2 | Cycle 3 |
+|---------|---------|---------|---------|
+|   1     |    0    |     0   |    0    |
+
+The cycle 0 is the first cycle produced in the FPGA (After the FPGA is configured, the cycle 0 starts). The DFF contains initially 1 (its initial value, set by the top **Init** parameter)
+
+In the next cycles, a value 0 is capture on the DFF
+
 TODO
 
 ### Example 2: Delaying a signal 2 cycles
