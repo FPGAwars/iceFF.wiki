@@ -220,13 +220,12 @@ A DFF with the **load input connected to the 1 constant** it is equivalent to a 
 
 ### Implementation
 
+
+The **DFF** is implemented with a system DFF and a **1-bit 2-1 Multiplexer**. While the `load` input (rst) is not active (0), the Sys-DFF is capturing its own value (curr_bit), so there is no change. When `load` is 1, the input data is captured.
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-13.png)
+
 TODO
-
-The system DFF with input reset is implemented with a system DFF and a 1-bit 2-1 Multiplexer. While the reset input (rst) is not active (0), the Sys-DFF is capturing the input data (d). When the reset input is active, the initial value is captured.
-
-Notice that the priority is on the `rst` pin, as it is used for selecting the multiplexer. No matter what value is in d if the rst input is 1
-
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-06.png)
 
 The **Sys-DFF-rst-verilog** is exactly the same than the Sys-DFF-rst but implemented directly in **verilog**:
 
@@ -253,6 +252,8 @@ begin
  
 end
 ```
+
+![](![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-11.png))
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
