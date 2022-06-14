@@ -194,9 +194,37 @@ Let's connect this delayed signal back to the reset input of the initial sys-DFF
 
 ## DFF
 
+The standard D flip-flop has **two inputs**: `data` (d) and `load`. It only captures the input when `load` is active (1). If `load` is 0, the input is ignored and the flip-flops does not change its value
 
+(Picture)
+
+It is behaviour is described on this table:
+
+| load | d | output (next cycle) | Description |
+|------|---|---------------------|-------------|
+| 0    | 0 |  No change          | The DFF does not change its value |
+| 0    | 1 |  No change          | The DFF does not change its value |
+| 1    | 0 |  0                  | The value 0 is captured |
+| 1    | 1 |  1                  | The value 1 is captured |
+
+Notice that the DFF behaves as a Sys-DFF when `load` is 1. 
+
+The sys-DFF let's us to store information only for one cycle. In the next cycle a new value will be captured (the sys-DFF is capturing all the tie). With the DFF we can retain the information all the time we want. It only changes when `load`is 1
 
 TODO
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-01.png)
+
+The input data at a given **cycle n** is captured on the rising edge of the system clock and output at the **cycle n+1**. Its initial value, (the value at cycle 0) can be set as a parameter. Its default value is 0
+
+This is the Truth table
+
+| input (cycle n) | output (cycle n+1) | 
+|-----------------|--------------------|
+|  0              |    0               |
+|  1              |    1               |
+
+Because the System DFF captures data at cycle n and output it at cycle n+1, it said that **it "Delays" the data 1 cycle**. That is the reason why it is call D Flip-Flip. The D means "Delay"
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
