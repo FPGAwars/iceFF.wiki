@@ -214,6 +214,10 @@ The sys-DFF let's us to store information only for one cycle. In the next cycle 
 
 The pulse symbol on the `load` input means that the DFF will capture one data per 1-cycle pulse. If you apply a 2-cycles pulse, the DFF will perform two consecutives captures (on two consecutive cycles)
 
+A DFF with the **load input connected to the 1 constant** it is equivalente to have a **System Flip-Flop** (Sys-DFF): It will capture on every system clock cycle
+
+(Picture)
+
 ### Implementation
 
 TODO
