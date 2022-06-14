@@ -307,7 +307,7 @@ TODO
 
 This is the classic example of turning ON an LED. When the SW1 button is pressed, the D Flip-flop captures a 1, and the LED is turned on
 
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-13.png)
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-17.png)
 
 
 -------
