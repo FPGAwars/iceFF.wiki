@@ -247,7 +247,7 @@ end
 
 TODO
 
-![](![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-11.png))
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-11.png)
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
