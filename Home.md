@@ -159,7 +159,42 @@ begin
  
 end
 ```
+
 ### Example 3: Generating a two cycles pulse
+
+A two cycles pulse is generated using a Sys-DFF with reset
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-08.png)
+
+The **generated signal** is captured with the LEDOscope and shown on the four LEDs:
+
+| LED0 (cycle 0) | LED1 (cycle 1) | LED (cycle 2) | LED (cycle 3) |
+|----------------|----------------|---------------|---------------|
+|   0            |      1         |      1        |       0       |
+
+Let's check how this output is generated. Let's assume first that we are using a sys-DFF without reset. The output signal will be s step function: it starts with 0 and it captures 1's in the next cycles:
+
+| Signal  | Cycle 0 | Cycle 1 | Cycle 2 | Cycle 3 |
+|---------|---------|---------|---------|---------|
+| Sys-DFF |   0     |    1    |    1    |    1    |
+
+Now let's delay this signal by 1 cycle, using another sys-DFF:
+
+| Signal          | Cycle 0 | Cycle 1 | Cycle 2 | Cycle 3 |
+|-----------------|---------|---------|---------|---------|
+| Sys-DFF delayed |   0     |    0    |    1    |    1    |
+
+Let's connect this delayed signal back to the reset input of the initial sys-DFF. At cycle 2 the reset is 1, therefore the sys-DFF is changed to its initial value in the next cycle, getting the final output signal
+
+| Signal          | Cycle 0 | Cycle 1 | Cycle 2 | Cycle 3 |
+|-----------------|---------|---------|---------|---------|
+| Sys-DFF-rst     |   0     |    1    |    1    |    0    |
+| rst             |   0     |    0    |    1    |    1    |
+
+
+
+
+
 
 TODO
 
