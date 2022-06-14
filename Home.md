@@ -131,7 +131,7 @@ This is the table that defines how this Flip-Flop works. The rst input has prior
 
 The system DFF with input reset is implemented with a system DFF and a 1-bit 2-1 Multiplexer. While the reset input (rst) is not active (0), the Sys-DFF is capturing the input data (d). When the reset input is active, the initial value is captured.
 
-Notice that the priority is on the `rst` pin, as it is used for selecting the multiplexer. Not matter what value is in d if the rst input is 1
+Notice that the priority is on the `rst` pin, as it is used for selecting the multiplexer. No matter what value is in d if the rst input is 1
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-06.png)
 
@@ -196,9 +196,9 @@ Let's connect this delayed signal back to the reset input of the initial sys-DFF
 
 The standard D flip-flop has **two inputs**: `data` (d) and `load`. It only captures the input when `load` is active (1). If `load` is 0, the input is ignored and the flip-flops does not change its value
 
-(Picture)
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-09.png)
 
-It is behaviour is described on this table:
+Its behaviour is described on this table:
 
 | load | d | output (next cycle) | Description |
 |------|---|---------------------|-------------|
@@ -211,20 +211,13 @@ Notice that the DFF behaves as a Sys-DFF when `load` is 1.
 
 The sys-DFF let's us to store information only for one cycle. In the next cycle a new value will be captured (the sys-DFF is capturing all the tie). With the DFF we can retain the information all the time we want. It only changes when `load`is 1
 
+The pulse symbol on the `load` input means that the DFF will capture one data per 1-cycle pulse. If you apply a 2-cycles pulse, the DFF will perform two consecutives captures (on two consecutive cycles)
+
+### Implementation
+
 TODO
 
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-01.png)
 
-The input data at a given **cycle n** is captured on the rising edge of the system clock and output at the **cycle n+1**. Its initial value, (the value at cycle 0) can be set as a parameter. Its default value is 0
-
-This is the Truth table
-
-| input (cycle n) | output (cycle n+1) | 
-|-----------------|--------------------|
-|  0              |    0               |
-|  1              |    1               |
-
-Because the System DFF captures data at cycle n and output it at cycle n+1, it said that **it "Delays" the data 1 cycle**. That is the reason why it is call D Flip-Flip. The D means "Delay"
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
