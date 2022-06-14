@@ -222,11 +222,11 @@ A DFF with the **load input connected to the 1 constant** it is equivalent to a 
 
 The **DFF** is implemented with a system DFF and a **1-bit 2-1 Multiplexer**. While the `load` input (rst) is not active (0), the Sys-DFF is capturing its own value (curr_bit), so there is no change. When `load` is 1, the input data is captured.
 
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-13.png)
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-11.png)
 
 The **DFF-verilog** is exactly the same than the DFF but implemented directly in **verilog**:
 
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-14.png)
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-12.png)
 
 This is the verilog code:
 
@@ -245,9 +245,11 @@ begin
 end
 ```
 
+### Example 4: Turning on a led with the button
+
 TODO
 
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-11.png)
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-13.png)
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
