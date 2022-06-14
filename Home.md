@@ -17,6 +17,7 @@
     * [Implementation](#implementation-2)  
     * [Example 4: Turning ON a LED with the button](#example-4-turning-on-a-led-with-the-button)  
   * [DFF with reset](#dff-with-reset)  
+    * [Implementation](#implementation-3)  
 
 # Introduction
 
