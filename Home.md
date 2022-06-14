@@ -278,9 +278,7 @@ The **DFF-rst** is implemented with a system DFF-rst and a **1-bit 2-1 Multiplex
 
 The **DFF-rst-verilog** is exactly the same than the DFF-rst but implemented directly in **verilog**:
 
-TODO
-
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-12.png)
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-16.png)
 
 This is the verilog code:
 
@@ -291,9 +289,12 @@ reg q = INI;
 always @(posedge clk)
 begin
  
- //-- When load is active
- //-- the input data is captured
- if (load == 1'b1)
+ //-- Priority for rst
+ if (rst == 1'b1)
+   q <=INI;
+   
+ //-- Load input data
+ else if (load == 1'b1)
    q <= d;
  
 end
