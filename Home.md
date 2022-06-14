@@ -15,6 +15,7 @@
     * [Example 3: Generating a two cycles pulse](#example-3-generating-a-two-cycles-pulse)  
   * [DFF](#dff)  
     * [Implementation](#implementation-2)  
+    * [Example 4: Turning ON a LED with the button](#example-4-turning-on-a-led-with-the-button)  
 
 # Introduction
 
