@@ -255,19 +255,19 @@ This is the classic example of turning ON an LED. When the SW1 button is pressed
 
 ## DFF with reset
 
-TODO
+The **D Flip-flop with reset** (DFF-rst) works exactly the same as the DFF, but it includes the `rst` input (with priority over load) for setting the DFF to its initial value
 
-The **System D Flip-flop with reset** (Sys-DFF-rst) works exactly the same as the Sys-DFF: it captures the input data on **every clock cycle**. But it includes the `rst` input (with priority over d) for setting the DFF to its initial value (The one set in their Init top parameter)
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-14.png)
 
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-05.png)
+This is the table that defines how this Flip-Flop works. The `rst` input has priority over the `load` input. When rst is 1, the output is always the initial value
 
-This is the table that defines how this Flip-Flop works. The rst input has priority over the data input. When rst is 1, the output is always the initial value
-
-| rst | d (cycle n) | output (cycle n+1) | 
-|-----|-------------|--------------------|
-|  0  |  0          |    0               |
-|  0  |  1          |    1               |
-|  1  |  x          | Initial value      |
+| rst | load | d (cycle n) | output (cycle n+1) | 
+|-----|------|-------------|--------------------|
+|  0  |  0   |  0          |    no change       |
+|  0  |  0   |  1          |    no change       |
+|  0  |  1   |  0          |    0               |
+|  0  |  1   |  1          |    1               |
+|  1  |  x   |  x          |    Initial value   |
 
 
 
