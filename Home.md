@@ -272,13 +272,13 @@ This is the table that defines how this Flip-Flop works. The `rst` input has pri
 
 ### Implementation
 
+The **DFF-rst** is implemented with a system DFF-rst and a **1-bit 2-1 Multiplexer**. While the `load` input is not active (0), the Sys-DFF-rst is capturing its own value (curr_bit), so there is no change. When `load` is 1, the input data is captured. When the `rst` input is set to 1, the Flip-flop changes to its initial value. The `rst` has priority over load
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-15.png)
+
+The **DFF-rst-verilog** is exactly the same than the DFF-rst but implemented directly in **verilog**:
+
 TODO
-
-The **DFF** is implemented with a system DFF and a **1-bit 2-1 Multiplexer**. While the `load` input (rst) is not active (0), the Sys-DFF is capturing its own value (curr_bit), so there is no change. When `load` is 1, the input data is captured.
-
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-11.png)
-
-The **DFF-verilog** is exactly the same than the DFF but implemented directly in **verilog**:
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-12.png)
 
