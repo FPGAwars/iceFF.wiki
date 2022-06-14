@@ -191,8 +191,7 @@ Let's connect this delayed signal back to the reset input of the initial sys-DFF
 | Sys-DFF-rst     |   0     |    1    |    1    |    0    |
 | rst             |   0     |    0    |    1    |    1    |
 
-
-
+## DFF
 
 
 
