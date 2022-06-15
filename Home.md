@@ -375,6 +375,18 @@ In addition, the output is connected directly to the LED7. As it is an oscilatin
 
 TODO
 
+The **System D Flip-flop with reset** (Sys-DFF-rst) works exactly the same as the Sys-DFF: it captures the input data on **every clock cycle**. But it includes the `rst` input (with priority over d) for setting the DFF to its initial value (The one set in their Init top parameter)
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-05.png)
+
+This is the table that defines how this Flip-Flop works. The rst input has priority over the data input. When rst is 1, the output is always the initial value
+
+| rst | d (cycle n) | output (cycle n+1) | 
+|-----|-------------|--------------------|
+|  0  |  0          |    0               |
+|  0  |  1          |    1               |
+|  1  |  x          | Initial value      |
+
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
 
