@@ -370,7 +370,9 @@ In this table the values of the TFF output signal are shown:
 
 In addition, the output is connected directly to the LED7. As it is an oscilating signal (ON-OFF-ON-...), the LED7 is turned ON but with less brightness. To appreciate its brightness the LED6 is also turned ON with a constant 1 (So that it has the maximum possible bright)
 
+## System TFF with reset
 
+TODO
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
