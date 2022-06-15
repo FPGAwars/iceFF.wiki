@@ -388,13 +388,11 @@ This is the table that defines how this Flip-Flop works. When rst is 1, the outp
 
 ### Implementation
 
-TODO
-
-The system DFF with input reset is implemented with a system DFF and a 1-bit 2-1 Multiplexer. While the reset input (rst) is not active (0), the Sys-DFF is capturing the input data (d). When the reset input is active, the initial value is captured.
-
-Notice that the priority is on the `rst` pin, as it is used for selecting the multiplexer. No matter what value is in d if the rst input is 1
+The **system TFF with input reset** is implemented with a **system TFF** and a NOT gate. While the reset input (rst) is not active (0), the Sys-TFF-rst is toggling. When the reset input is active, the initial value is captured.
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-06.png)
+
+TODO
 
 The **Sys-DFF-rst-verilog** is exactly the same than the Sys-DFF-rst but implemented directly in **verilog**:
 
