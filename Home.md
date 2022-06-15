@@ -394,7 +394,7 @@ The system DFF with input reset is implemented with a system DFF and a 1-bit 2-1
 
 Notice that the priority is on the `rst` pin, as it is used for selecting the multiplexer. No matter what value is in d if the rst input is 1
 
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-06.png)
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-06.png)
 
 The **Sys-DFF-rst-verilog** is exactly the same than the Sys-DFF-rst but implemented directly in **verilog**:
 
