@@ -337,8 +337,9 @@ The **System T Flip-Flop** is implemented from a **Sys-DFF** and a **NOT gate**.
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-02.png)
 
-TODO
+The **Sys-TFF-Verilog** block is exactly the same as **Sys-TFF** but implemented in verilog:
 
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-03.png)
 
 This is the verilog code:
 
@@ -346,14 +347,21 @@ This is the verilog code:
 //-- Initial value
 reg q = INI;
 
-//-- Capture the input data  
-//-- on the rising edge of  
-//-- the system clock
+//-- TFF
 always @(posedge clk)
-  q <= d;
+
+  //-- Toggle the Output
+  //-- on every clock cycle
+  q <= ~q;
 ```
 
+### Example 6: Watching the TFF with the LEDOscope
 
+TODO
+
+The **D Flip-Flop with reset** is used for turning on and off an LED. When the button **sw1** is pressed, a 1 is capture on the Flip-flop and the LED is turned on. If the **sw2** button is pressed, the Flip-Flop is reset to 0
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-17.png)
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
