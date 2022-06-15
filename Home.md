@@ -365,7 +365,7 @@ The output of the **Sys-TFF** is connected to a 4-bits LEDOscope so that we can 
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-04.png)
 
-In this table the values of the TFF output signal are shown:
+In this table the values of the sys-TFF output signal are shown:
 
 | Cycle 0 (LED0) | Cycle 1 (LED1) | Cycle 2 (LED2) | Cycle 3 (LED3) |
 |----------------|----------------|----------------|----------------|
@@ -418,19 +418,17 @@ always @(posedge clk)
 
 ### Example 7: Watching the TFF-rst with the LEDOscope
 
-TODO
+The output of the **Sys-TFF-rst** is connected to a 4-bits LEDOscope so that we can watch its values from the Cycles 0 to 3
 
-The output of the **Sys-TFF** is connected to a 4-bits LEDOscope so that we can watch its values from the Cycles 0 to 3
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-08.png)
 
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-04.png)
-
-In this table the values of the TFF output signal are shown:
+In this table the values of the sys-TFF-rst output signal are shown:
 
 | Cycle 0 (LED0) | Cycle 1 (LED1) | Cycle 2 (LED2) | Cycle 3 (LED3) |
 |----------------|----------------|----------------|----------------|
-| 0              | 1              | 0              | 1              |
+| 0              | 1              | 0              | 0              |
 
-In addition, the output is connected directly to the LED7. As it is an oscilating signal (ON-OFF-ON-...), the LED7 is turned ON but with less brightness. To appreciate its brightness the LED6 is also turned ON with a constant 1 (So that it has the maximum possible bright)
+Its output is similar to that of the example 6 (sys-TFF), but now the value at cycle 3 is 0 because its reset input is set to 1 in cycle 2. The reset signal comes from the D Flip-flop that is 0 at cycles 0 and 1. At cycle 2 it captures a 1, so that it reset the sys-TFF-rst and ouput 0 at cycle 3
 
 
 -------
