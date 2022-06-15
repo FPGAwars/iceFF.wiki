@@ -27,6 +27,7 @@
     * [Implementation](#implementation-5)  
     * [Example 7: Watching the TFF-rst with the LEDOscope](#example-7-watching-the-tff-rst-with-the-ledoscope)  
 
+
 # Introduction
 
 In this collection you will find **Flip Flops**. Use these blocks in your digital circuits for opensource FPGAs created with [icestudio](https://icestudio.io/)
@@ -430,7 +431,7 @@ In this table the values of the sys-TFF-rst output signal are shown:
 
 Its output is similar to that of the example 6 (sys-TFF), but now the value at cycle 3 is 0 because its reset input is set to 1 in cycle 2. The reset signal comes from the D Flip-flop that is 0 at cycles 0 and 1. At cycle 2 it captures a 1, so that it reset the sys-TFF-rst and ouput 0 at cycle 3
 
-## DFF
+## TFF
 
 TODO
 
