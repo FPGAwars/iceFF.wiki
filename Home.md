@@ -333,11 +333,12 @@ The **T** from TFF comes from "Toggle"
 
 ### Implementation
 
+The **System T Flip-Flop** is implemented from a **Sys-DFF** and a **NOT gate**. The value at cycle n is inverted and read in the next cycle (n+1). Therefore toggling the Flip-Flop
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-02.png)
+
 TODO
 
-As the System D Flip-flop is a **fundamental component**, it is implemented directly in Verilog
-
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-02.png)
 
 This is the verilog code:
 
@@ -351,6 +352,8 @@ reg q = INI;
 always @(posedge clk)
   q <= d;
 ```
+
+
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
