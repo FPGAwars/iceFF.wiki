@@ -25,6 +25,7 @@
     * [Example 6: Watching the TFF with the LEDOscope](#example-6-watching-the-tff-with-the-ledoscope)  
   * [System TFF with reset](#system-tff-with-reset)  
     * [Implementation](#implementation-5)  
+    * [Example 7: Watching the TFF-rst with the LEDOscope](example-7-watching-the-tff-rst-with-the-ledoscope)  
 
 # Introduction
 
