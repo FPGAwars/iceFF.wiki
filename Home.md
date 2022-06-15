@@ -415,6 +415,23 @@ always @(posedge clk)
     q <= ~q;
 ```
 
+### Example 7: Watching the TFF-rst with the LEDOscope
+
+TODO
+
+The output of the **Sys-TFF** is connected to a 4-bits LEDOscope so that we can watch its values from the Cycles 0 to 3
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-04.png)
+
+In this table the values of the TFF output signal are shown:
+
+| Cycle 0 (LED0) | Cycle 1 (LED1) | Cycle 2 (LED2) | Cycle 3 (LED3) |
+|----------------|----------------|----------------|----------------|
+| 0              | 1              | 0              | 1              |
+
+In addition, the output is connected directly to the LED7. As it is an oscilating signal (ON-OFF-ON-...), the LED7 is turned ON but with less brightness. To appreciate its brightness the LED6 is also turned ON with a constant 1 (So that it has the maximum possible bright)
+
+
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
 
