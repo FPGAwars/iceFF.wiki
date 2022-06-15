@@ -392,11 +392,9 @@ The **system TFF with input reset** is implemented with a **system TFF** and a N
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-06.png)
 
-TODO
-
 The **Sys-DFF-rst-verilog** is exactly the same than the Sys-DFF-rst but implemented directly in **verilog**:
 
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-07.png)
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-07.png)
 
 This is the verilog code:
 
@@ -404,20 +402,17 @@ This is the verilog code:
 //-- Initial value
 reg q = INI;
 
+//-- TFF
 always @(posedge clk)
-begin
- 
- //-- The priority is for
- //-- the reset input
- if (rst == 1'b1)
-   q <= INI;
-   
- //-- If reset is not active,
- //-- then capture the input data
- else
-   q <= d;
- 
-end
+
+  //-- Reset with priority
+  if (rst == 1'b1)
+    q <= INI;
+    
+  else
+    //-- Toggle the Output
+    //-- on every clock cycle
+    q <= ~q;
 ```
 
 -------
