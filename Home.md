@@ -436,20 +436,22 @@ Its output is similar to that of the example 6 (sys-TFF), but now the value at c
 
 TODO
 
-The standard D flip-flop has **two inputs**: `data` (d) and `load`. It only captures the input when `load` is active (1). If `load` is 0, the input is ignored and the flip-flops does not change its value
+The standard T flip-flop has **one input**: `toggle` (t). It only toggles when the `toggle` input is active (1). If `toggle` is 0 it remains with the same value
 
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-09.png)
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-09.png)
 
 Its behaviour is described on this table:
 
-| load | d | output (next cycle) | Description |
-|------|---|---------------------|-------------|
-| 0    | 0 |  No change          | The DFF does not change its value |
-| 0    | 1 |  No change          | The DFF does not change its value |
-| 1    | 0 |  0                  | The value 0 is captured |
-| 1    | 1 |  1                  | The value 1 is captured |
+| toggle | current value | output (next cycle) | Description |
+|--------|---------------|---------------------|-------------|
+| 0      | 0             | 0                   | No change   |
+| 0      | 1             | 0                   | No change   |
+| 1      | 0             |  1                  | Toggles     |
+| 1      | 1             |  0                  | Toggles     |
 
-Notice that the DFF behaves as a Sys-DFF when `load` is 1. 
+Notice that the TFF behaves as a Sys-TFF when `toggle` is 1. 
+
+TODO
 
 The sys-DFF let's us to store information only for one cycle. In the next cycle a new value will be captured (the sys-DFF is capturing all the tie). With the DFF we can retain the information all the time we want. It only changes when `load`is 1
 
