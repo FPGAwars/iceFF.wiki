@@ -333,7 +333,7 @@ The **T** from TFF comes from "Toggle"
 
 ### Implementation
 
-The **System T Flip-Flop** is implemented from a **Sys-DFF** and a **NOT gate**. The value at cycle n is inverted and read in the next cycle (n+1). Therefore toggling the Flip-Flop
+The **System T Flip-Flop** is implemented from a **Sys-DFF** and a **NOT gate**. The value at cycle n is inverted and read in the next cycle (n+1). Therefore toggling the Flip-Flop on every clock cycle
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-02.png)
 
