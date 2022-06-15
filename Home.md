@@ -434,8 +434,6 @@ Its output is similar to that of the example 6 (sys-TFF), but now the value at c
 
 ## TFF
 
-TODO
-
 The standard T flip-flop has **one input**: `toggle` (t). It only toggles when the `toggle` input is active (1). If `toggle` is 0 it remains with the same value
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-09.png)
