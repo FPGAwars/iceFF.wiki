@@ -61,7 +61,9 @@ Find **information about collections** and **how to install** them on this link:
 
 # D Flip-Flops
 
-TODO
+The D Flip-Flops stores 1-bit of information during a period of time. There are two main flavours: **System DFF** and **standard DFF**, with or without **reset input**
+
+TODO: Picture of the four DFFs
 
 ## System DFF
 
