@@ -61,7 +61,7 @@ Find **information about collections** and **how to install** them on this link:
 
 # D Flip-Flops
 
-The D Flip-Flops stores 1-bit of information during a period of time. There are two main flavours: **System DFF** and **standard DFF**, with or without **reset input**
+The D Flip-Flops store 1-bit of information during a period of time. There are two main flavours: **System DFF** and **standard DFF**, with or without **reset input**
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-00.png)
 
