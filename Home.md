@@ -33,6 +33,7 @@
     * [Implementation](#implementation-7)  
     * [Example 9: TFF-rst: Manual testing](#example-9-tff-rst-manual-testing)  
 * [RS Flip-flops](#rs-flip-flops)  
+  * [RS-FF with set priority](#rs-ff-with-set-priority)  
 
 
 # Introduction
