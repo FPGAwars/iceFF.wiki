@@ -454,8 +454,6 @@ Notice that the TFF behaves as a Sys-TFF when `toggle` is 1.
 
 ### Implementation
 
-TODO
-
 The **TFF** is implemented with a DFF and a **Not gate**. The data input receives its inverted output. When the `toogle` input is active, the DFF captures its inverse value. If `toogle` is 0, it remains with the same value.
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-11.png)
