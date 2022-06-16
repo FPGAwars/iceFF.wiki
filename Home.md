@@ -449,15 +449,8 @@ Its behaviour is described on this table:
 
 Notice that the TFF behaves as a Sys-TFF when `toggle` is 1. 
 
-TODO
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-10.png)
 
-The sys-DFF let's us to store information only for one cycle. In the next cycle a new value will be captured (the sys-DFF is capturing all the tie). With the DFF we can retain the information all the time we want. It only changes when `load`is 1
-
-The pulse symbol on the `load` input means that the DFF will capture one data per 1-cycle pulse. If you apply a 2-cycles pulse, the DFF will perform two consecutives captures (on two consecutive cycles)
-
-A DFF with the **load input connected to the 1 constant** it is equivalent to a **System Flip-Flop** (Sys-DFF): It will capture the input on every system clock cycle
-
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-10.png)
 
 
 -------
