@@ -478,6 +478,23 @@ always @(posedge clk)
     q <= ~q;
 ```
 
+### Example 8: Toggling a LED with a button
+
+TODO
+
+The output of the **Sys-TFF-rst** is connected to a 4-bits LEDOscope so that we can watch its values from the Cycles 0 to 3
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-08.png)
+
+In this table the values of the sys-TFF-rst output signal are shown:
+
+| Cycle 0 (LED0) | Cycle 1 (LED1) | Cycle 2 (LED2) | Cycle 3 (LED3) |
+|----------------|----------------|----------------|----------------|
+| 0              | 1              | 0              | 0              |
+
+Its output is similar to that of the example 6 (sys-TFF), but now the value at cycle 3 is 0 because its reset input is set to 1 in cycle 2. The reset signal comes from the D Flip-flop that is 0 at cycles 0 and 1. At cycle 2 it captures a 1, so that it reset the sys-TFF-rst and ouput 0 at cycle 3
+
+
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
 
