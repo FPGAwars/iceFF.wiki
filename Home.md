@@ -580,7 +580,22 @@ This is the table:
 
 ### Implementation
 
-TODO
+The **RS Flip-flops** are implemented from a **System DFF** with two **1-bit 2-1 Muxes** in cascade. 
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/rsff-02.png)
+
+The order of connection determines the **priority**. In the case of the RS with priority on set, the first mux is controlled by the `set` input. If `set` is 1, a constant 1 will be captured by the Sys-DFF in the next cycle, no matter what is the value for the `reset` signal
+
+If `set` is 0, the inputs comes from the second mux, which input is selected by the `reset` input. If `reset` is 1, a constant 0 is captured in the System DFF. If not, its current value is captured (so that there is no change on the flip-flop)
+
+The **RS-FF-set-verilog** is exactly the same than **RS-FF-set** but implemented in Verilog
+
+* TODO: Picture
+
+* TODO: Verilog code
+
+* TODO: Example 10
+
 
 ## RS-FF with priority on reset
 
