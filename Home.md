@@ -537,6 +537,9 @@ end
 
 ### Example 9: TFF-rst: Manual testing
 
+The LED is toggle with the SW1 button. When the button SW2 is pressed, the T Flip-Flop is reset
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-17.png)
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
