@@ -484,6 +484,23 @@ The TFF is connected to an LED. When the button is pressed, the LED is toggled
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-13.png)
 
+## TFF with reset
+
+The **T Flip-flop with reset** (TFF-rst) works exactly the same as the TFF, but it includes the `rst` input (with priority over toggle) for setting the TFF to its initial value
+
+TODO
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-14.png)
+
+This is the table that defines how this Flip-Flop works. The `rst` input has priority over the `toggle` input. When rst is 1, the output is always the initial value
+
+| rst | toggle | Current value (cycle n) | output (cycle n+1) | Description |
+|-----|--------|-------------------------|--------------------|-------------|
+|  0  |  0     |  0                      |    0               | No change   |
+|  0  |  0     |  1                      |    1               | No change   |
+|  0  |  1     |  0                      |    1               | Toggle      |
+|  0  |  1     |  1                      |    0               | Toggle      |
+|  1  |  x     |  x                      |    Initial value   |             |
 
 
 -------
