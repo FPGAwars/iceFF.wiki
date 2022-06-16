@@ -38,7 +38,7 @@
     * [Example 10: RS-FF-set: Manual testing](#example-10-rs-ff-set-manual-testing)  
   * [RS-FF with priority on reset](#rs-ff-with-priority-on-reset)  
     * [Implementation](#implementation-9)  
-
+    * [Example 11: RS-FF-Reset: Manual testing](#example-11-rs-ff-reset-manual-testing)  
 
 # Introduction
 
