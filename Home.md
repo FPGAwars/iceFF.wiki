@@ -28,6 +28,7 @@
     * [Example 7: Watching the TFF-rst with the LEDOscope](#example-7-watching-the-tff-rst-with-the-ledoscope)  
   * [TFF](#tff)  
     * [Implementation](#implementation-6)  
+    * []()
 
 
 # Introduction
@@ -460,25 +461,21 @@ The **TFF** is implemented with a DFF and a **Not gate**. The data input receive
 
 The **TFF-verilog** is exactly the same than the TFF but implemented directly in **verilog**:
 
-TODO
-
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-12.png)
 
 This is the verilog code:
 
 ```verilog
-//-- Initial value
 reg q = INI;
 
 always @(posedge clk)
-begin
- 
- //-- When load is active
- //-- the input data is captured
- if (load == 1'b1)
-   q <= d;
- 
-end
+
+  //-- If the toggle input
+  //-- is active...
+  if (t == 1'b1)
+  
+    //-- Toggle its value!
+    q <= ~q;
 ```
 
 -------
