@@ -619,7 +619,9 @@ end
 
 ### Example 10: RS-FF-set: Manual testing
 
-TODO
+This is an example of manually testing the RS Flip-Flip with priority on Set. Buttons SW1 and SW2 act on set and reset respectively
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/rsff-04.png)
 
 ## RS-FF with priority on reset
 
