@@ -547,11 +547,11 @@ The LED is toggle with the SW1 button. When the button SW2 is pressed, the T Fli
 
 TODO
 
-## RS-FF with set priority
+## RS-FF with priority on set
 
 TODO
 
-## RS-FF with reset priority
+## RS-FF with priority on reset
 
 TODO
 
