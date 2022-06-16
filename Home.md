@@ -29,6 +29,7 @@
   * [TFF](#tff)  
     * [Implementation](#implementation-6)  
     * [Example 8: Toggling a LED with a button](#example-8-toggling-a-led-with-a-button)  
+  * [TFF with Reset](#tff-with-reset)  
 
 
 # Introduction
