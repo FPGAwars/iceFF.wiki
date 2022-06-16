@@ -35,6 +35,7 @@
 * [RS Flip-flops](#rs-flip-flops)  
   * [RS-FF with set priority](#rs-ff-with-priority-on-set)  
     * [Implementation](#implementation-8)  
+    * [Example 10: RS-FF-set: Manual testing](#example-10-rs-ff-set-manual-testing)  
   * [RS-FF with priority on reset](#rs-ff-with-priority-on-reset)  
 
 
