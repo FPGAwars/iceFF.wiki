@@ -567,8 +567,7 @@ What happens if both inputs, r and s are active at the same time? In this case, 
 
 If set is active, the Flip-flop turns 1, no matter what the value on the reset input is. 
 
-(TODO): Picture
-
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/rsff-01.png)
 
 This is the table:
 
@@ -586,6 +585,8 @@ TODO
 ## RS-FF with priority on reset
 
 TODO
+
+
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
