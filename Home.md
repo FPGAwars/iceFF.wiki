@@ -595,6 +595,25 @@ The **RS-FF-set-verilog** is exactly the same than **RS-FF-set** but implemented
 This is the verilog code:
 
 ```verilog
+//-- Initial value
+reg q = INI;
+
+always @(posedge clk)
+begin
+
+  //-- Priority on set
+  //-- It is first checked
+  if (set == 1'b1) 
+    q <= 1'b1;
+    
+  //-- Second: check reset
+  else if (reset == 1'b1)
+    q <= 1'b0;
+    
+  //-- In any other case the FF
+  //-- remains in its current 
+  //-- state (no change)
+end
 ```
 
 * TODO: Example 10
