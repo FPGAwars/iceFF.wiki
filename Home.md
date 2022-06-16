@@ -648,9 +648,7 @@ The implementation is similar to that of the RS-FF with priority on set: a Syste
 
 The **RS-FF-reset-verilog** is exactly the same than **RS-FF-reset** but implemented in Verilog
 
-TODO
-
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/rsff-03.png)
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/rsff-07.png)
 
 This is the verilog code:
 
@@ -661,23 +659,25 @@ reg q = INI;
 always @(posedge clk)
 begin
 
-  //-- Priority on set
+  //-- Priority on reset
   //-- It is first checked
-  if (set == 1'b1) 
-    q <= 1'b1;
-    
-  //-- Second: check reset
-  else if (reset == 1'b1)
+  if (reset == 1'b1) 
     q <= 1'b0;
+    
+  //-- Second: check set
+  else if (set == 1'b1)
+    q <= 1'b1;
     
   //-- In any other case the FF
   //-- remains in its current 
   //-- state (no change)
 end
 ```
+### Example 11: RS-FF-reset: Manual testing
 
-TODO
+This is an example of manually testing the RS Flip-Flip with priority on Reset. Buttons SW1 and SW2 act on set and reset respectively
 
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/rsff-08.png)
 
 
 -------
