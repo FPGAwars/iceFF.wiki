@@ -489,9 +489,7 @@ The TFF is connected to an LED. When the button is pressed, the LED is toggled
 
 The **T Flip-flop with reset** (TFF-rst) works exactly the same as the TFF, but it includes the `rst` input (with priority over toggle) for setting the TFF to its initial value
 
-TODO
-
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-14.png)
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-14.png)
 
 This is the table that defines how this Flip-Flop works. The `rst` input has priority over the `toggle` input. When rst is 1, the output is always the initial value
 
@@ -503,6 +501,41 @@ This is the table that defines how this Flip-Flop works. The `rst` input has pri
 |  0  |  1     |  1                      |    0               | Toggle      |
 |  1  |  x     |  x                      |    Initial value   |             |
 
+### Implementation
+
+TODO
+
+The system DFF with input reset is implemented with a system DFF and a 1-bit 2-1 Multiplexer. While the reset input (rst) is not active (0), the Sys-DFF is capturing the input data (d). When the reset input is active, the initial value is captured.
+
+Notice that the priority is on the `rst` pin, as it is used for selecting the multiplexer. No matter what value is in d if the rst input is 1
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-06.png)
+
+The **Sys-DFF-rst-verilog** is exactly the same than the Sys-DFF-rst but implemented directly in **verilog**:
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-07.png)
+
+This is the verilog code:
+
+```verilog
+//-- Initial value
+reg q = INI;
+
+always @(posedge clk)
+begin
+ 
+ //-- The priority is for
+ //-- the reset input
+ if (rst == 1'b1)
+   q <= INI;
+   
+ //-- If reset is not active,
+ //-- then capture the input data
+ else
+   q <= d;
+ 
+end
+```
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
