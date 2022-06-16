@@ -546,9 +546,34 @@ The LED is toggle with the SW1 button. When the button SW2 is pressed, the T Fli
 
 # RS Flip-Flops
 
-TODO
+The **RS Flip-Flops** have two inputs called `reset` and `set`. When `reset` is 1, the Flip-Flop value changes to 0. When 'set' is 1, the value changes to 1. 
+
+TODO: (Picture)
+
+
+This is the table that describes its behaviour:
+
+| r input | s input | current value | output (next cycle) | Descripttion |
+|---------|---------|---------------|---------------------|--------------|
+| 0       |   0     | 0             | 0                   | No change    |
+| 0       |   0     | 1             | 1                   | No change    |
+| 0       |   1     | x             | 1                   | Set value to 1 |
+| 1       |   0     | x             | 0                   | Set value to 0 (Reset) |
+
+What happens if both inputs, r and s are active at the same time? In this case, the behaviour depends on the priority given to the inputs. There are two flavours: RS-FF with priority on set and RS-FF with priority on reset
 
 ## RS-FF with priority on set
+
+If set is active, the Flip-flop turns 1, no matter what the value on the reset input is. This is the table:
+
+| r input | s input | current value | output (next cycle) | Descripttion |
+|---------|---------|---------------|---------------------|--------------|
+| 0       |   0     | 0             | 0                   | No change    |
+| 0       |   0     | 1             | 1                   | No change    |
+| 1       |   0     | x             | 0                   | Set value to 0 (Reset) |
+| x       |   1     | x             | 1                   | Set value to 1 (Priority on set)|
+
+### Implementation
 
 TODO
 
