@@ -510,9 +510,7 @@ The **TFF with reset** is implemented with a **DFF with reset** and a **Not gate
 
 The **TFF-rst-verilog** is exactly the same than the TFF-rst but implemented directly in **verilog**:
 
-TODO
-
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-07.png)
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-16.png)
 
 This is the verilog code:
 
@@ -529,9 +527,9 @@ begin
    q <= INI;
    
  //-- If reset is not active,
- //-- then capture the input data
- else
-   q <= d;
+ //-- check the toogle input
+ else if (t == 1'b1)
+   q <= ~ q;
  
 end
 ```
