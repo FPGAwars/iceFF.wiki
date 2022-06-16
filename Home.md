@@ -565,7 +565,12 @@ What happens if both inputs, r and s are active at the same time? In this case, 
 
 ## RS-FF with priority on set
 
-If set is active, the Flip-flop turns 1, no matter what the value on the reset input is. This is the table:
+If set is active, the Flip-flop turns 1, no matter what the value on the reset input is. 
+
+(TODO): Picture
+
+
+This is the table:
 
 | r input | s input | current value | output (next cycle) | Descripttion |
 |---------|---------|---------------|---------------------|--------------|
