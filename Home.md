@@ -504,15 +504,13 @@ This is the table that defines how this Flip-Flop works. The `rst` input has pri
 
 ### Implementation
 
+The **TFF with reset** is implemented with a **DFF with reset** and a **Not gate**. While the reset input (rst) is not active (0), the DFF-rst is capturing the input data (d) when `load` is 1. This data comes from its inverted output. When the reset input is active, the initial value is captured 
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-15.png)
+
+The **TFF-rst-verilog** is exactly the same than the TFF-rst but implemented directly in **verilog**:
+
 TODO
-
-The system DFF with input reset is implemented with a system DFF and a 1-bit 2-1 Multiplexer. While the reset input (rst) is not active (0), the Sys-DFF is capturing the input data (d). When the reset input is active, the initial value is captured.
-
-Notice that the priority is on the `rst` pin, as it is used for selecting the multiplexer. No matter what value is in d if the rst input is 1
-
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-06.png)
-
-The **Sys-DFF-rst-verilog** is exactly the same than the Sys-DFF-rst but implemented directly in **verilog**:
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-07.png)
 
