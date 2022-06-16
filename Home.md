@@ -639,6 +639,46 @@ This is the table:
 | 1       |   x     | x             | 0                   | Set value to 0 (Priority on Reset) |
 
 
+### Implementation
+
+TODO
+
+The **RS Flip-flops** are implemented from a **System DFF** with two **1-bit 2-1 Muxes** in cascade. 
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/rsff-02.png)
+
+The order of connection determines the **priority**. In the case of the RS with priority on set, the first mux is controlled by the `set` input. If `set` is 1, a constant 1 will be captured by the Sys-DFF in the next cycle, no matter what is the value for the `reset` signal
+
+If `set` is 0, the data input comes from the second mux, which input is selected by the `reset` input. If `reset` is 1, a constant 0 is captured in the System DFF. If not, its current value is captured (so that there is no change on the flip-flop)
+
+The **RS-FF-set-verilog** is exactly the same than **RS-FF-set** but implemented in Verilog
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/rsff-03.png)
+
+This is the verilog code:
+
+```verilog
+//-- Initial value
+reg q = INI;
+
+always @(posedge clk)
+begin
+
+  //-- Priority on set
+  //-- It is first checked
+  if (set == 1'b1) 
+    q <= 1'b1;
+    
+  //-- Second: check reset
+  else if (reset == 1'b1)
+    q <= 1'b0;
+    
+  //-- In any other case the FF
+  //-- remains in its current 
+  //-- state (no change)
+end
+```
+
 TODO
 
 
