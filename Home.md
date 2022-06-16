@@ -534,6 +534,9 @@ begin
 end
 ```
 
+### Example 9: TFF-rst: Manual testing
+
+
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
 
