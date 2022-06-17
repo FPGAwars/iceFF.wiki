@@ -49,7 +49,7 @@
 
 In this collection you will find **Flip Flops**. Use these blocks in your digital circuits for opensource FPGAs created with [icestudio](https://icestudio.io/)
 
-TODO: Image with different flavours of Flip-flops
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/intro-01.png)
 
 # Installation in Icestudio  
 
