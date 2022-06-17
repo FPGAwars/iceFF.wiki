@@ -109,11 +109,11 @@ In this example an **initial pulse** is generated using a system DFF. The pulse 
 |---------|---------|---------|---------|
 |   1     |    0    |     0   |    0    |
 
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-03.png)
+
 The cycle 0 is the first cycle produced in the FPGA (After the FPGA is configured, the cycle 0 starts). The DFF contains initially 1 (its initial value, set by the top **Init** parameter)
 
 In the next cycles, a value 0 is captured on the DFF
-
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-03.png)
 
 The output signal from the DFF is measurred with the [LEDOscope](https://github.com/FPGAwars/iceLedoscope). It allow us to see the first 4 cycles of a signal. The value for every cycle is display on a LED. After loading this circuit on the Alhambra-II board the state of the LEDs will be:
 
