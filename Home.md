@@ -18,7 +18,7 @@
     * [Example 4: Turning ON an LED with the button](#example-4-turning-on-an-led-with-the-button)  
   * [DFF with reset](#dff-with-reset)  
     * [Implementation](#implementation-3)  
-    * [Example 5: Turning a LED ON and OFF with two buttons](#example-5-turning-a-led-on-and-off-with-two-buttons)  
+    * [Example 5: Turning an LED ON and OFF with two buttons](#example-5-turning-an-led-on-and-off-with-two-buttons)  
 * [T Flip-Flops](#t-flip-flops)  
   * [System TFF](#system-tff)  
     * [Implementation](#implementation-4)  
@@ -331,7 +331,7 @@ begin
 end
 ```
 
-### Example 5: Turning a LED on and off with two buttons
+### Example 5: Turning an LED on and off with two buttons
 
 The **D Flip-Flop with reset** is used for turning on and off an LED. When the button **sw1** is pressed, a 1 is capture on the Flip-flop and the LED is turned on. If the **sw2** button is pressed, the Flip-Flop is reset to 0
 
