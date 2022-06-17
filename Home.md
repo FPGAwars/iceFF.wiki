@@ -569,13 +569,13 @@ The **RS Flip-Flops** have two inputs called `reset` and `set`. When `reset` is 
 This is the table that describes its behaviour:
 
 | reset input | set input | current value | output (next cycle) | Descripttion |
-|-------------|---------|---------------|---------------------|--------------|
-| 0           |   0     | 0             | 0                   | No change    |
-| 0           |   0     | 1             | 1                   | No change    |
-| 0           |   1     | x             | 1                   | Set value to 1 |
-| 1           |   0     | x             | 0                   | Set value to 0 (Reset) |
+|-------------|-----------|---------------|---------------------|--------------|
+| 0           |   0       | 0             | 0                   | No change    |
+| 0           |   0       | 1             | 1                   | No change    |
+| 0           |   1       | x             | 1                   | Set value to 1 |
+| 1           |   0       | x             | 0                   | Set value to 0 (Reset) |
 
-What happens if both inputs, r and s are active at the same time? In this case, the behaviour depends on the priority given to the inputs. There are two flavours: RS-FF with priority on set and RS-FF with priority on reset
+What happens if both inputs, `reset` and `set` are active at the same time? In this case, the behaviour depends on the priority given to the inputs. There are two flavours: RS-FF with priority on set and RS-FF with priority on reset
 
 ## RS-FF with priority on set
 
