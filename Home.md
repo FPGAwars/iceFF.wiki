@@ -336,7 +336,9 @@ The **D Flip-Flop with reset** is used for turning on and off an LED. When the b
 
 # T Flip-Flops
 
-TODO
+The T Flip-Flops start with an initial value and toggles it according to an event. There are two main flavours: **System TFF** and **standard TFF**, with or without **reset input**
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-00.png)
 
 ## System TFF
 
