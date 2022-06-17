@@ -349,7 +349,7 @@ The **system T Flip-flop** (Sys-TFF) toggles on **every clock cycle**. Therefore
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-01.png)
 
-If its initial value is 0, these are the output at the cycles 0, 1, 2...:  0, 1, 0, 1, 0, 1, 0, ... 
+If its initial value is 0, this is the output:  0, 1, 0, 1, 0, 1, 0, ... 
 
 This is the Truth table
 
