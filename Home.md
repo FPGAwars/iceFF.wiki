@@ -585,12 +585,12 @@ If set is active, the Flip-flop turns 1, no matter what the value on the reset i
 
 This is the table:
 
-| r input | s input | current value | output (next cycle) | Descripttion |
-|---------|---------|---------------|---------------------|--------------|
-| 0       |   0     | 0             | 0                   | No change    |
-| 0       |   0     | 1             | 1                   | No change    |
-| 1       |   0     | x             | 0                   | Set value to 0 (Reset) |
-| x       |   1     | x             | 1                   | Set value to 1 (Priority on set)|
+| reset input | set input | current value | output (next cycle) | Descripttion |
+|-------------|---------|---------------|---------------------|--------------|
+| 0           |   0     | 0             | 0                   | No change    |
+| 0           |   0     | 1             | 1                   | No change    |
+| 1           |   0     | x             | 0                   | Set value to 0 (Reset) |
+| x           |   1     | x             | 1                   | Set value to 1 (Priority on set)|
 
 ### Implementation
 
