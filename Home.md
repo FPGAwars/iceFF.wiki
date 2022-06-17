@@ -729,7 +729,7 @@ You can contribute in different manners:
 
 These are the **steps to follow** for contributing:
 
-1. Fork the **iceCoders** repo into your github account
+1. Fork the **iceFF** repo into your github account
 2. Clone it to your computer
 3. Install the collection as an external collection, so that you can access it from icestudio (See: [Other uses: External collection](https://github.com/FPGAwars/iceK/wiki#other-uses-external-collections))
 4. Create your own block 
