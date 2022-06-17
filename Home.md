@@ -15,7 +15,7 @@
     * [Example 3: Generating a two cycles pulse](#example-3-generating-a-two-cycles-pulse)  
   * [DFF](#dff)  
     * [Implementation](#implementation-2)  
-    * [Example 4: Turning ON a LED with the button](#example-4-turning-on-a-led-with-the-button)  
+    * [Example 4: Turning ON an LED with the button](#example-4-turning-on-a-led-with-the-button)  
   * [DFF with reset](#dff-with-reset)  
     * [Implementation](#implementation-3)  
     * [Example 5: Turning a LED ON and OFF with two buttons](#example-5-turning-a-led-on-and-off-with-two-buttons)  
@@ -118,7 +118,7 @@ The cycle 0 is the first cycle produced in the FPGA (After the FPGA is configure
 
 In the next cycles, a value 0 is captured on the DFF
 
-The output signal from the DFF is measurred with the [LEDOscope](https://github.com/FPGAwars/iceLedoscope). It allow us to see the first 4 cycles of a signal. The value for every cycle is display on a LED. After loading this circuit on the Alhambra-II board the state of the LEDs will be:
+The output signal from the DFF is measurred with the [LEDOscope](https://github.com/FPGAwars/iceLedoscope). It allow us to see the first 4 cycles of a signal. The value for every cycle is display on na LED. After loading this circuit on the Alhambra-II board the state of the LEDs will be:
 
 |  LED0 (cycle 0) | LED 1 (cycle 1) | LED 2 (cycle 2) | LED 3 (cycle 3) |
 |-----------------|-----------------|-----------------|-----------------|
