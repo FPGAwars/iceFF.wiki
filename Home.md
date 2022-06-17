@@ -15,7 +15,7 @@
     * [Example 3: Generating a two cycles pulse](#example-3-generating-a-two-cycles-pulse)  
   * [DFF](#dff)  
     * [Implementation](#implementation-2)  
-    * [Example 4: Turning ON an LED with the button](#example-4-turning-on-a-led-with-the-button)  
+    * [Example 4: Turning ON an LED with the button](#example-4-turning-on-an-led-with-the-button)  
   * [DFF with reset](#dff-with-reset)  
     * [Implementation](#implementation-3)  
     * [Example 5: Turning a LED ON and OFF with two buttons](#example-5-turning-a-led-on-and-off-with-two-buttons)  
@@ -279,7 +279,7 @@ begin
 end
 ```
 
-### Example 4: Turning on a LED with the button
+### Example 4: Turning on an LED with the button
 
 This is the classic example of turning ON an LED. When the SW1 button is pressed, the D Flip-flop captures a 1, and the LED is turned on
 
