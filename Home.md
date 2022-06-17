@@ -579,7 +579,7 @@ What happens if both inputs, `reset` and `set` are active at the same time? In t
 
 ## RS-FF with priority on set
 
-If set is active, the Flip-flop turns 1, no matter what the value on the reset input is. 
+If `set` is active, the Flip-flop turns 1, no matter what the value on the `reset` input is. 
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/rsff-01.png)
 
