@@ -644,12 +644,12 @@ If reset is active, the Flip-flop turns 0, no matter what the value on the set i
 
 This is the table:
 
-| r input | s input | current value | output (next cycle) | Descripttion |
-|---------|---------|---------------|---------------------|--------------|
-| 0       |   0     | 0             | 0                   | No change    |
-| 0       |   0     | 1             | 1                   | No change    |
-| 0       |   1     | x             | 1                   | Set value to 1 (set)|
-| 1       |   x     | x             | 0                   | Set value to 0 (Priority on Reset) |
+| reset input | set input | current value | output (next cycle) | Descripttion |
+|-------------|---------|---------------|---------------------|--------------|
+| 0           |   0     | 0             | 0                   | No change    |
+| 0           |   0     | 1             | 1                   | No change    |
+| 0           |   1     | x             | 1                   | Set value to 1 (set)|
+| 1           |   x     | x             | 0                   | Set value to 0 (Priority on Reset) |
 
 
 ### Implementation
