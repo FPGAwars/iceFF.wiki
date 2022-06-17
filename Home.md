@@ -342,7 +342,7 @@ The T Flip-Flops start with an initial value and toggles it according to an even
 
 ## System TFF
 
-The **system T Flip-flop** (Sys-TFF) toggles on **every clock cycle**. Therefore, this is is a component that is all the time toggling, at the system clock frecuency (very fast) 
+The **system T Flip-flop** (Sys-TFF) toggles on **every clock cycle**. Therefore, this is is a component that is all the time toggling, at the system clock frecuency (very fast). The event that causes it to toggle is a rising edge on the system clock 
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-01.png)
 
@@ -454,7 +454,7 @@ Its output is similar to that of the example 6 (sys-TFF), but now the value at c
 
 ## TFF
 
-The standard T flip-flop has **one input**: `toggle` (t). It only toggles when the `toggle` input is active (1). If `toggle` is 0 it remains with the same value
+The standard T flip-flop has **one input**: `toggle` (t). It only toggles when the `toggle` input is active (1). If `toggle` is 0 it remains with the same value. The event that causes it to toggle is a 1 in the input `toggle` signal
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/tff-09.png)
 
