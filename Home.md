@@ -715,7 +715,7 @@ This is the **Index** file:
 
 * **00-Index.ice**:
 
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/translation-01.png)
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/index-01.png)
 
 # Contributing to the collection
 
