@@ -244,7 +244,7 @@ Its behaviour is described on this table:
 
 Notice that the DFF behaves as a Sys-DFF when `load` is 1. 
 
-The sys-DFF let's us to store information only for one cycle. In the next cycle a new value will be captured (the sys-DFF is capturing all the tie). With the DFF we can retain the information all the time we want. It only changes when `load`is 1
+The sys-DFF let's us to store information only for one cycle. In the next cycle a new value will be captured (the sys-DFF is capturing all the time). With the DFF we can retain the information all the time we want. It only changes when `load`is 1
 
 The pulse symbol on the `load` input means that the DFF will capture one data per 1-cycle pulse. If you apply a 2-cycles pulse, the DFF will perform two consecutives captures (on two consecutive cycles)
 
