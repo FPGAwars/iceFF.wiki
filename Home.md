@@ -118,7 +118,7 @@ The cycle 0 is the first cycle produced in the FPGA (After the FPGA is configure
 
 In the next cycles, a value 0 is captured on the DFF
 
-The output signal from the DFF is measurred with the [LEDOscope](https://github.com/FPGAwars/iceLedoscope). It allow us to see the first 4 cycles of a signal. The value for every cycle is display on na LED. After loading this circuit on the Alhambra-II board the state of the LEDs will be:
+The output signal from the DFF is measurred with the [LEDOscope](https://github.com/FPGAwars/iceLedoscope). It allow us to see the first 4 cycles of a signal. The value for every cycle is display on an LED. After loading this circuit on the Alhambra-II board the state of the LEDs will be:
 
 |  LED0 (cycle 0) | LED 1 (cycle 1) | LED 2 (cycle 2) | LED 3 (cycle 3) |
 |-----------------|-----------------|-----------------|-----------------|
