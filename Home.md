@@ -560,7 +560,7 @@ The LED is toggle with the SW1 button. When the button SW2 is pressed, the T Fli
 
 The **RS Flip-Flops** have two inputs called `reset` and `set`. When `reset` is 1, the Flip-Flop value changes to 0. When 'set' is 1, the value changes to 1. 
 
-TODO: (Picture)
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/rsff-00.png)
 
 
 This is the table that describes its behaviour:
