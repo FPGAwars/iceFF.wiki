@@ -638,7 +638,7 @@ This is an example of manually testing the RS Flip-Flip with priority on Set. Bu
 
 ## RS-FF with priority on reset
 
-If reset is active, the Flip-flop turns 0, no matter what the value on the set input is. 
+If `reset` is active, the Flip-flop turns 0, no matter what the value on the `set` input is. 
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/rsff-05.png)
 
