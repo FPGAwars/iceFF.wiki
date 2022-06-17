@@ -80,7 +80,7 @@ This is the Truth table
 |  0              |    0               |
 |  1              |    1               |
 
-Because the System DFF captures data at cycle n and output it at cycle n+1, it said that **it "Delays" the data 1 cycle**. That is the reason why it is call D Flip-Flip. The D means "Delay"
+Because the System DFF captures data at cycle n and output it at cycle n+1, it its said that **it "Delays" the data 1 cycle**. That is the reason why it is call D Flip-Flip. The D means "Delay"
 
 ### Implementation
 
