@@ -333,7 +333,7 @@ end
 
 ### Example 5: Turning an LED on and off with two buttons
 
-The **D Flip-Flop with reset** is used for turning on and off an LED. When the button **sw1** is pressed, a 1 is capture on the Flip-flop and the LED is turned on. If the **sw2** button is pressed, the Flip-Flop is reset to 0
+The **D Flip-Flop with reset** is used for turning on and off an LED. When the button **sw1** is pressed, a 1 is captured on the Flip-flop and the LED is turned on. If the **sw2** button is pressed, the Flip-Flop is reset to 0
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-17.png)
 
