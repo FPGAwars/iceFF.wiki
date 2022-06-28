@@ -1,4 +1,4 @@
-### [iceRegs Home page](https://github.com/FPGAwars/iceRegs/wiki)  
+### [iceFF Home page](https://github.com/FPGAwars/iceFF/wiki)  
 
 ### [ICESTUDIO](https://github.com/FPGAwars/icestudio/wiki)  
 
