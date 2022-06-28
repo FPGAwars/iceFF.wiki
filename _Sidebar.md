@@ -1,4 +1,4 @@
-### [iceFF Home page](https://github.com/FPGAwars/iceFF/wiki)  
+### [iceRegs Home page](https://github.com/FPGAwars/iceRegs/wiki)  
 
 ### [ICESTUDIO](https://github.com/FPGAwars/icestudio/wiki)  
 
@@ -11,3 +11,4 @@
 * [IceMux](https://github.com/FPGAwars/iceMux/wiki): Muxes and Demuxes  
 * [IceCoders](https://github.com/FPGAwars/iceCoders/wiki): Binary Encoders and Decoders  
 * [IceFF](https://github.com/FPGAwars/iceFF/wiki): Flip-Flops
+* [iceRegs](https://github.com/FPGAwars/iceRegs/wiki): Registers and Shift registers
