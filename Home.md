@@ -69,7 +69,7 @@ The D Flip-Flops store 1-bit of information during a period of time. There are t
 
 The **system D Flip-flop** (Sys-DFF) captures the input data on **every clock cycle**. Therefore, this is is a component that is all the time reading information, at the system clock frecuency (very fast)
 
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-01.png)
+![](https://github.com/FPGAwars/iceFF/blob/main/wiki/images/dff-01.svg)
 
 The input data at a given **cycle n** is captured on the rising edge of the system clock and output at the **cycle n+1**. Its initial value, (the value at cycle 0) can be set as a parameter. Its default value is 0
 
