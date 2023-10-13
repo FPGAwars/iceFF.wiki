@@ -63,7 +63,7 @@ Find **information about collections** and **how to install** them on this link:
 
 The D Flip-Flops store 1-bit of information during a period of time. There are two main flavours: **System DFF** and **standard DFF**, with or without **reset input**
 
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-00.png)
+![](https://github.com/FPGAwars/iceFF/blob/main/wiki/images/dff-00.svg)
 
 ## System DFF
 
