@@ -82,6 +82,8 @@ This is the Truth table
 
 Because the System DFF captures data at cycle n and output it at cycle n+1, it its said that **it "Delays" the data 1 cycle**. That is the reason why it is call D Flip-Flip. The D means "Delay"
 
+**NOTE**: Notice that the DFF component has an `nc` output. It means **Not connected**. This output is NOT USED. It is placed there for aligning the input and output. These two pins, input (d) and output (q) are now on the same horizontal line. It allows us to connect many DFF in cascade keeping all of them in the same horizontal file (perfectly aligned)
+
 ### Implementation
 
 As the System D Flip-flop is a **fundamental component**, it is implemented directly in Verilog
