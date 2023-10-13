@@ -92,13 +92,17 @@ This is the verilog code:
 
 ```verilog
 //-- Initial value
-reg q = INI;
+reg qi = INI;
 
 //-- Capture the input data  
 //-- on the rising edge of  
 //-- the system clock
 always @(posedge clk)
-  q <= d;
+  qi <= d;
+  
+//-- Connect the register with the
+//-- output
+assign q = qi;
 ```
 
 ### Example 1: Generating an initial 1-cycle pulse
