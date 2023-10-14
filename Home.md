@@ -309,8 +309,6 @@ The system DFF with load and reset is implemented with a system DFF and two 1-bi
 
 The **Sys-DFF-ld-rst-verilog** is exactly the same than the Sys-DFF-ld-rst but implemented directly in **verilog**:
 
-TODO
-
 This is the verilog code:
 
 ```verilog
@@ -320,13 +318,19 @@ reg qi = INI;
 always @(posedge clk)
 begin
  
- //-- When load is active
- //-- the input data is captured
- if (load == 1'b1)
-   qi <= d;
+ //-- Reset the circuit
+ if (rst == 1'b1)
+   qi <= INI;
+   
  else
-   //-- if not, the serial input is captured
-   qi <= si;
+ 
+   //-- When load is active
+   //-- the input data is captured
+   if (load == 1'b1)
+     qi <= d;
+   else
+     //-- if not, the serial input is captured
+     qi <= si;
  
 end
 
