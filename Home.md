@@ -237,6 +237,14 @@ Let's connect this delayed signal back to the reset input of the initial sys-DFF
 | Sys-DFF-rst     |   0     |    1    |    1    |    0    |
 | rst             |   0     |    0    |    1    |    1    |
 
+## System DFF with load
+
+TODO
+
+## System DFF with load and reset
+
+TODO
+
 ## DFF
 
 The standard D flip-flop has **two inputs**: `data` (d) and `load`. It only captures the input when `load` is active (1). If `load` is 0, the input is ignored and the flip-flops does not change its value
