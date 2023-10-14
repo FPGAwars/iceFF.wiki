@@ -255,15 +255,13 @@ This is the table that defines how this Flip-Flop works
 
 ### Implementation
 
+The system DFF with load reset is implemented with a system DFF and a 1-bit 2-1 Multiplexer. While the load input (load) is not active (0), the Sys-DFF is capturing the serial data (`si`). When the load input is active, the `d` input is captured.
+
+![](https://github.com/FPGAwars/iceFF/blob/main/wiki/images/dff-08-2.png)
+
+The **Sys-DFF-ld-verilog** is exactly the same than the Sys-DFF-ld but implemented directly in **verilog**:
+
 TODO
-
-The system DFF with input reset is implemented with a system DFF and a 1-bit 2-1 Multiplexer. While the reset input (rst) is not active (0), the Sys-DFF is capturing the input data (d). When the reset input is active, the initial value is captured.
-
-Notice that the priority is on the `rst` pin, as it is used for selecting the multiplexer. No matter what value is in d if the rst input is 1
-
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-06.png)
-
-The **Sys-DFF-rst-verilog** is exactly the same than the Sys-DFF-rst but implemented directly in **verilog**:
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-07.png)
 
