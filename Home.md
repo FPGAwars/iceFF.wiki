@@ -184,7 +184,7 @@ This is the verilog code:
 
 ```verilog
 //-- Initial value
-reg q = INI;
+reg qi = INI;
 
 always @(posedge clk)
 begin
@@ -192,14 +192,18 @@ begin
  //-- The priority is for
  //-- the reset input
  if (rst == 1'b1)
-   q <= INI;
+   qi <= INI;
    
  //-- If reset is not active,
  //-- then capture the input data
  else
-   q <= d;
+   qi <= d;
  
 end
+
+//-- Connect the register with the
+//-- output
+assign q = qi;
 ```
 
 ### Example 3: Generating a two cycles pulse
