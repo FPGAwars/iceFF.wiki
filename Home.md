@@ -15,6 +15,7 @@
     * [Example 3: Generating a two cycles pulse](#example-3-generating-a-two-cycles-pulse)  
   * [System DFF with load](#system-dff-with-load)  
     * [Implementation](#implementation-2)  
+  * [System DFF with load and reset](#system-dff-with-load-and-reset)  
   * [DFF](#dff)  
     * [Implementation](#implementation-2)  
     * [Example 4: Turning ON an LED with the button](#example-4-turning-on-an-led-with-the-button)  
