@@ -289,6 +289,50 @@ assign q = qi;
 
 TODO
 
+The **System D Flip-flop with load** (Sys-DFF-load) works exactly the same as the Sys-DFF: it captures the input data on **every clock cycle**. But its inputs come from the input `si` (serial input). When the `load` input is active, the data is capture from the `d` input instead of `si`. This special kind of flip-flop is used for implemeting shift registers
+
+![](https://github.com/FPGAwars/iceFF/blob/main/wiki/images/dff-08-1.svg)
+
+This is the table that defines how this Flip-Flop works
+
+| load | d (cycle n) | si (cycle n) |output (cycle n+1) | 
+|------|-------------|--------------|-------|
+|  0   |  d          |    si        |   si  |
+|  1   |  d          |    si        |    d  |
+
+
+### Implementation
+
+The system DFF with load reset is implemented with a system DFF and a 1-bit 2-1 Multiplexer. While the load input (load) is not active (0), the Sys-DFF is capturing the serial data (`si`). When the load input is active, the `d` input is captured.
+
+![](https://github.com/FPGAwars/iceFF/blob/main/wiki/images/dff-08-2.png)
+
+The **Sys-DFF-ld-verilog** is exactly the same than the Sys-DFF-ld but implemented directly in **verilog**:
+
+This is the verilog code:
+
+```verilog
+//-- Initial value
+reg qi = INI;
+
+always @(posedge clk)
+begin
+ 
+ //-- When load is active
+ //-- the input data is captured
+ if (load == 1'b1)
+   qi <= d;
+ else
+   //-- if not, the serial input is captured
+   qi <= si;
+ 
+end
+
+//-- Connect the register with the
+//-- output
+assign q = qi;
+```
+
 ## DFF
 
 The standard D flip-flop has **two inputs**: `data` (d) and `load`. It only captures the input when `load` is active (1). If `load` is 0, the input is ignored and the flip-flops does not change its value
