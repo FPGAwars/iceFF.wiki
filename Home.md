@@ -288,21 +288,21 @@ assign q = qi;
 
 ## System DFF with load and reset
 
-TODO
+The **System D Flip-flop with load and reset** (Sys-DFF-ld-rst) works exactly the same as the Sys-DFF-ld, but includes the `rst` input. When `rst` is 1, the Flip-flop is loaded with its initial value. `rst` has more priority than `load`
 
-The **System D Flip-flop with load** (Sys-DFF-load) works exactly the same as the Sys-DFF: it captures the input data on **every clock cycle**. But its inputs come from the input `si` (serial input). When the `load` input is active, the data is capture from the `d` input instead of `si`. This special kind of flip-flop is used for implemeting shift registers
-
-![](https://github.com/FPGAwars/iceFF/blob/main/wiki/images/dff-08-1.svg)
+![](https://github.com/FPGAwars/iceFF/blob/main/wiki/images/dff-08-3.svg)
 
 This is the table that defines how this Flip-Flop works
 
-| load | d (cycle n) | si (cycle n) |output (cycle n+1) | 
-|------|-------------|--------------|-------|
-|  0   |  d          |    si        |   si  |
-|  1   |  d          |    si        |    d  |
-
+| rst | load | d (cycle n) | si (cycle n) |output (cycle n+1) | 
+|-----|------|-------------|--------------|-------------------|
+|  0  |  0   |  d          |    si        |   si              |
+|  0  |  1   |  d          |    si        |    d              |
+|  1  |  x   |  x          |     x        |  Initial value    |
 
 ### Implementation
+
+TODO
 
 The system DFF with load reset is implemented with a system DFF and a 1-bit 2-1 Multiplexer. While the load input (load) is not active (0), the Sys-DFF is capturing the serial data (`si`). When the load input is active, the `d` input is captured.
 
