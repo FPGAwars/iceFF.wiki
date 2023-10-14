@@ -261,10 +261,6 @@ The system DFF with load reset is implemented with a system DFF and a 1-bit 2-1 
 
 The **Sys-DFF-ld-verilog** is exactly the same than the Sys-DFF-ld but implemented directly in **verilog**:
 
-TODO
-
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-07.png)
-
 This is the verilog code:
 
 ```verilog
@@ -274,15 +270,13 @@ reg qi = INI;
 always @(posedge clk)
 begin
  
- //-- The priority is for
- //-- the reset input
- if (rst == 1'b1)
-   qi <= INI;
-   
- //-- If reset is not active,
- //-- then capture the input data
- else
+ //-- When load is active
+ //-- the input data is captured
+ if (load == 1'b1)
    qi <= d;
+ else
+   //-- if not, the serial input is captured
+   qi <= si;
  
 end
 
@@ -290,8 +284,6 @@ end
 //-- output
 assign q = qi;
 ```
-
-
 
 ## System DFF with load and reset
 
