@@ -241,21 +241,20 @@ Let's connect this delayed signal back to the reset input of the initial sys-DFF
 ## System DFF with load
 
 The **System D Flip-flop with load** (Sys-DFF-load) works exactly the same as the Sys-DFF: it captures the input data on **every clock cycle**. But its inputs come from the input `si` (serial input). When the `load` input is active, the data is capture from the `d` input instead of `si`. This special kind of flip-flop is used for implemeting shift registers
- 
-TODO
 
-![](https://github.com/FPGAwars/iceFF/blob/main/wiki/images/dff-05.svg)
+![](https://github.com/FPGAwars/iceFF/blob/main/wiki/images/dff-08-1.svg)
 
-This is the table that defines how this Flip-Flop works. The rst input has priority over the data input. When rst is 1, the output is always the initial value
+This is the table that defines how this Flip-Flop works
 
-| rst | d (cycle n) | output (cycle n+1) | 
-|-----|-------------|--------------------|
-|  0  |  0          |    0               |
-|  0  |  1          |    1               |
-|  1  |  x          | Initial value      |
+| load | d (cycle n) | si (cycle n) |output (cycle n+1) | 
+|------|-------------|--------------|-------|
+|  0   |  d          |    si        |   si  |
+|  1   |  d          |    si        |    d  |
 
 
 ### Implementation
+
+TODO
 
 The system DFF with input reset is implemented with a system DFF and a 1-bit 2-1 Multiplexer. While the reset input (rst) is not active (0), the Sys-DFF is capturing the input data (d). When the reset input is active, the initial value is captured.
 
