@@ -305,11 +305,11 @@ This is the table that defines how this Flip-Flop works
 
 The system DFF with load and reset is implemented with a system DFF and two 1-bit 2-1 Multiplexers in cascade
 
+![](https://github.com/FPGAwars/iceFF/blob/main/wiki/images/dff-08-4.png)
+
+The **Sys-DFF-ld-rst-verilog** is exactly the same than the Sys-DFF-ld-rst but implemented directly in **verilog**:
+
 TODO
-
-![](https://github.com/FPGAwars/iceFF/blob/main/wiki/images/dff-08-2.png)
-
-The **Sys-DFF-ld-verilog** is exactly the same than the Sys-DFF-ld but implemented directly in **verilog**:
 
 This is the verilog code:
 
