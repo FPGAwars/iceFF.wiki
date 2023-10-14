@@ -257,7 +257,7 @@ This is the table that defines how this Flip-Flop works
 
 ### Implementation
 
-The system DFF with load reset is implemented with a system DFF and a 1-bit 2-1 Multiplexer. While the load input (load) is not active (0), the Sys-DFF is capturing the serial data (`si`). When the load input is active, the `d` input is captured.
+The system DFF with load is implemented with a system DFF and a 1-bit 2-1 Multiplexer. While the load input (load) is not active (0), the Sys-DFF is capturing the serial data (`si`). When the load input is active, the `d` input is captured.
 
 ![](https://github.com/FPGAwars/iceFF/blob/main/wiki/images/dff-08-2.png)
 
@@ -303,9 +303,9 @@ This is the table that defines how this Flip-Flop works
 
 ### Implementation
 
-TODO
+The system DFF with load and reset is implemented with a system DFF and two 1-bit 2-1 Multiplexers in cascade
 
-The system DFF with load reset is implemented with a system DFF and a 1-bit 2-1 Multiplexer. While the load input (load) is not active (0), the Sys-DFF is capturing the serial data (`si`). When the load input is active, the `d` input is captured.
+TODO
 
 ![](https://github.com/FPGAwars/iceFF/blob/main/wiki/images/dff-08-2.png)
 
