@@ -18,7 +18,7 @@
   * [System DFF with load and reset](#system-dff-with-load-and-reset)  
     * [Implementation](#implementation-3)  
   * [DFF](#dff)  
-    * [Implementation](#implementation-2)  
+    * [Implementation](#implementation-4)  
     * [Example 4: Turning ON an LED with the button](#example-4-turning-on-an-led-with-the-button)  
   * [DFF with reset](#dff-with-reset)  
     * [Implementation](#implementation-3)  
