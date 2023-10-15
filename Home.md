@@ -378,7 +378,7 @@ This is the verilog code:
 
 ```verilog
 //-- Initial value
-reg q = INI;
+reg qi = INI;
 
 always @(posedge clk)
 begin
@@ -386,9 +386,14 @@ begin
  //-- When load is active
  //-- the input data is captured
  if (load == 1'b1)
-   q <= d;
+   qi <= d;
  
 end
+
+//-- Connect the register with the
+//-- output
+assign q = qi;
+
 ```
 
 ### Example 4: Turning on an LED with the button
