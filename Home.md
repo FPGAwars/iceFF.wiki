@@ -496,14 +496,19 @@ This is the verilog code:
 
 ```verilog
 //-- Initial value
-reg q = INI;
+reg qi = INI;
 
 //-- TFF
 always @(posedge clk)
 
   //-- Toggle the Output
   //-- on every clock cycle
-  q <= ~q;
+  qi <= ~qi;
+  
+//-- Connect the register with the
+//-- output
+assign q = qi;
+
 ```
 
 ### Example 6: Watching the TFF with the LEDOscope
