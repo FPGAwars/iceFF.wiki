@@ -362,7 +362,7 @@ The pulse symbol on the `load` input means that the DFF will capture one data pe
 
 A DFF with the **load input connected to the 1 constant** it is equivalent to a **System Flip-Flop** (Sys-DFF): It will capture the input on every system clock cycle
 
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-10.png)
+![](https://github.com/FPGAwars/iceFF/blob/main/wiki/images/dff-10.svg)
 
 ### Implementation
 
