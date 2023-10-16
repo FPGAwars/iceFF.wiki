@@ -432,20 +432,25 @@ This is the verilog code:
 
 ```verilog
 //-- Initial value
-reg q = INI;
+reg qi = INI;
 
 always @(posedge clk)
 begin
  
  //-- Priority for rst
  if (rst == 1'b1)
-   q <=INI;
+   qi <=INI;
    
  //-- Load input data
  else if (load == 1'b1)
-   q <= d;
+   qi <= d;
  
 end
+
+//-- Connect the register with the
+//-- output
+assign q = qi;
+
 ```
 
 ### Example 5: Turning an LED on and off with two buttons
