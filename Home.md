@@ -750,7 +750,7 @@ This is the verilog code:
 
 ```verilog
 //-- Initial value
-reg q = INI;
+reg qi = INI;
 
 always @(posedge clk)
 begin
@@ -758,16 +758,21 @@ begin
   //-- Priority on set
   //-- It is first checked
   if (set == 1'b1) 
-    q <= 1'b1;
+    qi <= 1'b1;
     
   //-- Second: check reset
   else if (reset == 1'b1)
-    q <= 1'b0;
+    qi <= 1'b0;
     
   //-- In any other case the FF
   //-- remains in its current 
   //-- state (no change)
 end
+
+//-- Connect the register with the
+//-- output
+assign q = qi;
+
 ```
 
 ### Example 10: RS-FF-set: Manual testing
