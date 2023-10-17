@@ -618,16 +618,21 @@ The **TFF-verilog** is exactly the same than the TFF but implemented directly in
 This is the verilog code:
 
 ```verilog
-reg q = INI;
+//-- Initial value
+reg qi = INI;
 
 always @(posedge clk)
+begin
+ 
+ //-- check the toogle input
+ if (t == 1'b1)
+   qi <= ~ qi;
+ 
+end
 
-  //-- If the toggle input
-  //-- is active...
-  if (t == 1'b1)
-  
-    //-- Toggle its value!
-    q <= ~q;
+//-- Connect the register with the
+//-- output
+assign q = qi;
 ```
 
 ### Example 8: Toggling a LED with a button
