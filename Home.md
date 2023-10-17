@@ -671,7 +671,7 @@ This is the verilog code:
 
 ```verilog
 //-- Initial value
-reg q = INI;
+reg qi = INI;
 
 always @(posedge clk)
 begin
@@ -679,14 +679,18 @@ begin
  //-- The priority is for
  //-- the reset input
  if (rst == 1'b1)
-   q <= INI;
+   qi <= INI;
    
  //-- If reset is not active,
  //-- check the toogle input
  else if (t == 1'b1)
-   q <= ~ q;
+   qi <= ~ qi;
  
 end
+
+//-- Connect the register with the
+//-- output
+assign q = qi;
 ```
 
 ### Example 9: TFF-rst: Manual testing
