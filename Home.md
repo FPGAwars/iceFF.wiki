@@ -43,6 +43,7 @@
   * [RS-FF with priority on reset](#rs-ff-with-priority-on-reset)  
     * [Implementation](#implementation-11)  
     * [Example 11: RS-FF-Reset: Manual testing](#example-11-rs-ff-reset-manual-testing)  
+* [TestBenches](#testbenches)  
 * [Translations](#translations)  
 * [Organization of the collection](#organization-of-the-collection)  
 * [Contributing to the collection](#contributing-to-the-collection)  
