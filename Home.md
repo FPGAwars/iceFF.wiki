@@ -842,6 +842,11 @@ This is an example of manually testing the RS Flip-Flip with priority on Reset. 
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/rsff-08.png)
 
+# TestBenches
+
+The circuits used for testing all que components of this collection can be found on this collection:
+* [IceFF-TB](https://github.com/FPGAwars/iceFF-TB): Testbenches for the Flip-flops. It is intended for developers, not for final users
+
 # Translations
 
 The collection can be translated to any language. Any translation is very welcome!! 😀️ If you want to **translate** it to your **native languaje** please **follow these instructions**: [Translating the collection into your language](https://github.com/FPGAwars/iceK/wiki/Translating-the-collection-into-your-language). This instructions are for the **iceK** collection, but the translation procedure is the same for any other collection
@@ -866,11 +871,6 @@ This is the **Index** file:
 * **00-Index.ice**:
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/index-01.png)
-
-# TestBenches
-
-The circuits used for testing all que components of this collection can be found on this collection:
-* [IceFF-TB](https://github.com/FPGAwars/iceFF-TB): Testbenches for the Flip-flops. It is intended for developers, not for final users
 
 # Contributing to the collection
 
